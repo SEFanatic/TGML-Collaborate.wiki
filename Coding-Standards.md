@@ -1,5 +1,6 @@
 **Exposed Properties**
 to be used on all components to give user 1 location for all changes needed to be made to use the component
+
 **Display**
 * Width will default at 100 pixels
 * If point can be overridden, then Override Icon will be visible (15 pixel width)
