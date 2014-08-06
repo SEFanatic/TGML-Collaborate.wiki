@@ -1,5 +1,11 @@
 **Exposed Properties**
 to be used on all components to give user 1 location for all changes needed to be made to use the component
+     *Display*
+          * Width will default at 100 pixels
+          * If point can be overridden, then Override Icon will be visible (15 pixel width)
+          * Prevent Default will be Exposed and set for intention of component
+          * State0 and State1 will be used to define text of Digital Values
+          * If point can be overridden, then Override Icon will be visible (15 pixel width)
 
 **Javascript**
 * Code will need to contain comments
